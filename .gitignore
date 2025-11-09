@@ -1,0 +1,6 @@
+app/emotion/
+app/sarcasm/
+.venv/
+__pycache__/
+*.pyc
+.idea/
